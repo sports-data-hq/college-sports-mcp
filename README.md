@@ -1,5 +1,7 @@
 # College Sports API MCP server
 
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-listed-8f1d27?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=com.collegesportsapi/mcp)
+
 **The college sports data API.** Scores, box scores, play-by-play, historical sportsbook lines, standings and our own team ratings for Division I football (FBS and FCS), men's and women's basketball and baseball, on one key. REST and a remote MCP server, so the same account works from code and from Claude, ChatGPT, Cursor or any MCP client.
 
 Website: https://collegesportsapi.com?utm_source=github&utm_medium=readme&utm_campaign=college-sports-mcp · Docs: https://collegesportsapi.com/docs/?utm_source=github&utm_medium=readme&utm_campaign=college-sports-mcp · Get a key: https://app.collegesportsapi.com/signup?utm_source=github&utm_medium=readme&utm_campaign=college-sports-mcp · Coverage and known limits: https://collegesportsapi.com/coverage/?utm_source=github&utm_medium=readme&utm_campaign=college-sports-mcp
