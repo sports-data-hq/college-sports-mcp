@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.noahowsh/collegesportsapi",
+  "title": "College Sports API",
+  "description": "College sports data API: Division I football, basketball and baseball. REST and MCP, free plan.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "repository": {
+    "url": "https://github.com/sports-data-hq/college-sports-mcp",
+    "source": "github"
+  },
+  "homepage": "https://collegesportsapi.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.collegesportsapi.com/mcp",
+      "headers": [
+        {
+          "name": "x-api-key",
+          "description": "Your College Sports API key. Get a free key (500 credits every month) at app.collegesportsapi.com/signup",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
