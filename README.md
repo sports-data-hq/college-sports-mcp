@@ -1,5 +1,7 @@
 # College Sports API MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sports-data-hq-college-sports-mcp-cc832f46/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sports-data-hq-college-sports-mcp-cc832f46)
+
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-listed-8f1d27?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=com.collegesportsapi/mcp)
 
 **The college sports data API.** Scores, box scores, play-by-play, historical sportsbook lines, standings and our own team ratings for Division I football (FBS and FCS), men's and women's basketball, baseball and softball, on one key. REST and a remote MCP server, so the same account works from code and from Claude, ChatGPT, Cursor or any MCP client.
