@@ -42,15 +42,14 @@ Every tool works the same way: POST `https://api.collegesportsapi.com/v1/<sport>
 Remote MCP server over Streamable HTTP: `https://mcp.collegesportsapi.com/mcp`
 
 - **Claude, ChatGPT and other connector clients:** add `https://mcp.collegesportsapi.com/mcp` as a custom connector and sign in. No key to paste.
-- **Clients that take a header:** send your key as `x-api-key`.
+- **Clients that take a header:** send your key as `x-api-key`, read from the environment variable `COLLEGE_SPORTS_API_KEY` (see [llms-install.md](llms-install.md)). Never put a key in a URL or paste it into a chat with an AI assistant.
 
 ```json
 {
   "mcpServers": {
     "college-sports-api": {
       "type": "http",
-      "url": "https://mcp.collegesportsapi.com/mcp",
-      "headers": { "x-api-key": "YOUR_API_KEY" }
+      "url": "https://mcp.collegesportsapi.com/mcp"
     }
   }
 }
