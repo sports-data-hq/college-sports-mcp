@@ -30,7 +30,7 @@ Every tool works the same way: POST `https://api.collegesportsapi.com/v1/<sport>
 
 ## At a glance
 
-- 122 tools across six leagues: football (FBS) 20, football (FCS) 14, men's basketball 32, women's basketball 25, baseball 18, softball 13. Each call costs 1 to 25 credits; the tables below have every price.
+- 128 tools across six leagues: football (FBS) 21, football (FCS) 15, men's basketball 34, women's basketball 27, baseball 18, softball 13. Each call costs 1 to 25 credits; the tables below have every price.
 - Free: 500 credits every month, no card. Plans: Starter $19/month (10,000 credits), Pro $49/month (30,000 credits), Scale $149/month (125,000 credits), Business $299/month (300,000 credits). Every plan includes every sport and commercial use.
 - History: football since 2004, men's basketball since 2013-14, women's basketball since 2014-15, baseball since 2010.
 - Team ids are the same across sports, with a [crosswalk](https://collegesportsapi.com/crosswalk/?utm_source=github&utm_medium=readme&utm_campaign=college-sports-mcp) to other common ids and one page per [Division I school](https://collegesportsapi.com/teams/?utm_source=github&utm_medium=readme&utm_campaign=college-sports-mcp).
@@ -70,7 +70,7 @@ Claude: [calls run_tool with baseball get_leaders]
 
 ## Tools and prices
 
-### Football (FBS): 20 tools
+### Football (FBS): 21 tools
 
 `POST https://api.collegesportsapi.com/v1/football/<tool>` · [reference](https://collegesportsapi.com/docs/football/?utm_source=github&utm_medium=readme&utm_campaign=college-sports-mcp)
 
@@ -79,10 +79,10 @@ Claude: [calls run_tool with baseball get_leaders]
 | 1 | list_teams |
 | 2 | get_schedule, get_standings, get_ratings, get_rankings, search_players |
 | 5 | get_games, get_team_stats, get_player_stats, get_player_leaders, get_line_at_time, get_bracket_forecast |
-| 10 | get_game_detail, get_head_to_head, get_plays, get_odds, get_player_props, get_alt_lines |
+| 10 | get_game_detail, get_head_to_head, get_plays, get_odds, get_player_props, get_alt_lines, get_slate |
 | 25 | get_line_movement, get_prop_projections |
 
-### Football (FCS): 14 tools
+### Football (FCS): 15 tools
 
 `POST https://api.collegesportsapi.com/v1/football/fcs/<tool>` · [reference](https://collegesportsapi.com/docs/football-fcs/?utm_source=github&utm_medium=readme&utm_campaign=college-sports-mcp)
 
@@ -91,10 +91,10 @@ Claude: [calls run_tool with baseball get_leaders]
 | 1 | list_teams |
 | 2 | get_schedule, get_standings, get_rankings, search_players |
 | 5 | get_games, get_team_stats, get_player_stats, get_player_leaders |
-| 10 | get_game_detail, get_head_to_head, get_plays, get_odds |
+| 10 | get_game_detail, get_head_to_head, get_plays, get_odds, get_slate |
 | 25 | get_line_movement |
 
-### Men's basketball: 32 tools
+### Men's basketball: 34 tools
 
 `POST https://api.collegesportsapi.com/v1/basketball/men/<tool>` · [reference](https://collegesportsapi.com/docs/basketball-men/?utm_source=github&utm_medium=readme&utm_campaign=college-sports-mcp)
 
@@ -102,11 +102,11 @@ Claude: [calls run_tool with baseball get_leaders]
 | --- | --- |
 | 1 | list_teams, search_players, get_data_status |
 | 2 | list_games, get_schedule, get_standings, get_ratings, get_rankings, get_roster |
-| 5 | get_game, get_player, get_player_games, get_leaders, get_team_stats, get_odds, get_line_at_time, get_line_vs_close, get_rest_and_travel, get_game_probabilities, get_projected_field |
-| 10 | get_plays, get_line_movement, get_player_props, get_prop_history, get_prop_movement, get_prop_probabilities, get_fair_prices, get_alt_lines |
+| 5 | get_game, get_player, get_player_games, get_leaders, get_team_stats, get_odds, get_line_at_time, get_line_vs_close, get_rest_and_travel, get_game_probabilities, get_projected_field, get_officials |
+| 10 | get_slate, get_plays, get_line_movement, get_player_props, get_prop_history, get_prop_movement, get_prop_probabilities, get_fair_prices, get_alt_lines |
 | 25 | get_prop_correlation, get_prop_backtest, get_prop_projections, get_book_accuracy |
 
-### Women's basketball: 25 tools
+### Women's basketball: 27 tools
 
 `POST https://api.collegesportsapi.com/v1/basketball/women/<tool>` · [reference](https://collegesportsapi.com/docs/basketball-women/?utm_source=github&utm_medium=readme&utm_campaign=college-sports-mcp)
 
@@ -114,8 +114,8 @@ Claude: [calls run_tool with baseball get_leaders]
 | --- | --- |
 | 1 | list_teams, search_players, get_data_status |
 | 2 | list_games, get_schedule, get_standings, get_ratings, get_rankings, get_roster |
-| 5 | get_game, get_player, get_player_games, get_leaders, get_team_stats, get_odds, get_line_at_time, get_line_vs_close, get_rest_and_travel, get_game_probabilities, get_projected_field |
-| 10 | get_plays, get_line_movement, get_fair_prices |
+| 5 | get_game, get_player, get_player_games, get_leaders, get_team_stats, get_odds, get_line_at_time, get_line_vs_close, get_rest_and_travel, get_game_probabilities, get_projected_field, get_officials |
+| 10 | get_slate, get_plays, get_line_movement, get_fair_prices |
 | 25 | get_prop_projections, get_book_accuracy |
 
 ### Baseball: 18 tools
